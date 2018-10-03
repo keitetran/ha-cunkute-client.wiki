@@ -1,0 +1,12 @@
+- 2018/03/10
+Update component ROOM
+Add new key GROUP on json file
+
+  "name": "Barthroom",
+  "component": "room",
+  "group": "group.barthroom_switch",
+  "light": "switch.barthroom_light",
+  "fan": false,
+  "icon": "mdi mdi-shower",
+  "doorSensor": "binary_sensor.barthroom_door",
+  "tempSensor": false
